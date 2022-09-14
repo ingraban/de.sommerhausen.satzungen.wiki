@@ -28,7 +28,7 @@ Sie dürfen das Recht von Satzungen, Verordnungen und Gesetzen der übergeordnet
 22.	Satzung über die Begründung eines besonderen Vorkaufsrechts
 23.	Verwaltungskostensatzung
 24.	Straßen/Wegegesetz, Widmung
-25.	Archivsatzung und Geb. Satzung
+25.	[Archivsatzung](ArchS) und Geb. Satzung
 26.	Abstandsflächensatzung
 27.	Merkblatt Plakatierung
 
