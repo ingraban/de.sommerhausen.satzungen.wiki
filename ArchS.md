@@ -20,70 +20,104 @@ Zum Archivgut gehört auch Dokumentationsmaterial, das von dem Marktarchiv ergä
 ## Abschnitt II Aufgaben
 
 ### §3 Aufgaben des Marktarchivs
-(1) Der Markt Sommerhausen unterhält ein Archiv. Das Marktarchiv ist die gemeindliche Fachdienststelle für alle Fragen des gemeindlichen Archivwesens und der Gemeindegeschichte.
-(2) Das Marktarchiv hat die Aufgabe das Archivgut aller Ämter der Marktgemeinde sowie der gemeindlichen Eigenbetriebe und Beteiligungsgesellschaften zu archivieren. Diese Aufgabe erstreckt sich auch auf Archivgut der Rechtsvorgänger der Marktgemeinde und der Funktionsvorgänger der in Satz 1 genannten Stellen.
-(3) Das Marktarchiv kann auch Archivgut sonstiger öffentlicher Stellen (vgl. Art. 13 Absatz 1, 14 Absatz 1 BayArchivG) archivieren. Es gilt diese Satzung soweit Vereinbarungen oder Rechtsvorschriften nichts anderes bestimmen.
 
-  Markt Sommerhausen
-Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen
-(Inkrafttreten: 12.09.2020) Seite 3 von 8
-(4) Das Marktarchiv kann auf Grund von Vereinbarungen oder letztwilligen Verfügungen auch privates Archivgut archivieren. Für dieses Archivgut gilt diese Satzung mit der Maßgabe, dass besondere Vereinbarungen mit Eigentümerinnen und Eigentümern oder besondere Festlegungen in den letztwilligen Verfügungen unberührt bleiben. Soweit dem/der Betroffenen Schutzrechte gegenüber der bisher speichernden Stelle zustehen, richten sich diese nunmehr auch gegen das Marktarchiv.
-(5) Das Marktarchiv berät die gemeindliche Verwaltung bei der Verwaltung und Sicherung ihrer Unterlagen. Es kann außerdem nichtgemeindliche Archiveigentümerinnen und Archiveigentümer bei der Sicherung und Nutzbarmachung ihres Archivguts beraten und unterstützen, soweit daran ein gemeindliches Interesse besteht.
+(1) Der Markt Sommerhausen unterhält ein Archiv. 
+Das Marktarchiv ist die gemeindliche Fachdienststelle für alle Fragen des gemeindlichen Archivwesens und der Gemeindegeschichte.
+
+(2) Das Marktarchiv hat die Aufgabe das Archivgut aller Ämter der Marktgemeinde sowie der gemeindlichen Eigenbetriebe und Beteiligungsgesellschaften zu archivieren. 
+Diese Aufgabe erstreckt sich auch auf Archivgut der Rechtsvorgänger der Marktgemeinde und der Funktionsvorgänger der in Satz 1 genannten Stellen.
+
+(3) Das Marktarchiv kann auch Archivgut sonstiger öffentlicher Stellen (vgl. Art. 13 Absatz 1, 14 Absatz 1 BayArchivG) archivieren. 
+Es gilt diese Satzung soweit Vereinbarungen oder Rechtsvorschriften nichts anderes bestimmen.
+
+(4) Das Marktarchiv kann auf Grund von Vereinbarungen oder letztwilligen Verfügungen auch privates Archivgut archivieren. 
+Für dieses Archivgut gilt diese Satzung mit der Maßgabe, dass besondere Vereinbarungen mit Eigentümerinnen und Eigentümern oder besondere Festlegungen in den letztwilligen Verfügungen unberührt bleiben. 
+Soweit dem/der Betroffenen Schutzrechte gegenüber der bisher speichernden Stelle zustehen, richten sich diese nunmehr auch gegen das Marktarchiv.
+
+(5) Das Marktarchiv berät die gemeindliche Verwaltung bei der Verwaltung und Sicherung ihrer Unterlagen. 
+Es kann außerdem nichtgemeindliche Archiveigentümerinnen und Archiveigentümer bei der Sicherung und Nutzbarmachung ihres Archivguts beraten und unterstützen, soweit daran ein gemeindliches Interesse besteht.
+
 (6) Das Marktarchiv fördert die Erforschung der Gemeinde- und Heimatgeschichte.
-§4 Auftragsarchivierung
-Das Marktarchiv kann Unterlagen übernehmen, deren besondere Aufbewahrungsfristen noch nicht abgelaufen sind und bei denen das Verfügungsrecht den abgebenden Stellen vorbehalten bleibt (Auftragsarchivierung). Für die Unterlagen gelten die bisher für sie maßgebenden Rechtsvorschriften fort. Die Verantwortung des Marktarchivs beschränkt sich auf die in § 5 Absatz 1 Satz 1 bestimmten Maßnahmen.
-§5
-Verwaltung und Sicherung des Archivgutes
-(1) Das Marktarchiv hat die ordnungs- und sachgemäße dauernde Aufbewahrung und Benutzbarkeit des Archivgutes und seinen Schutz vor unbefugter Benutzung oder Vernichtung durch geeignete technische, personelle und organisatorische Maßnahmen sicherzustellen. Das Marktarchiv hat das Verfügungsrecht über das Archivgut und ist befugt, das Archivgut nach archivwissenschaftlichen Gesichtspunkten zu ordnen, durch Findmittel zu erschließen, sowie Unterlagen, deren Archivwürdigkeit nicht mehr gegeben ist, zu vernichten.
+
+### §4 Auftragsarchivierung
+Das Marktarchiv kann Unterlagen übernehmen, deren besondere Aufbewahrungsfristen noch nicht abgelaufen sind und bei denen das Verfügungsrecht den abgebenden Stellen vorbehalten bleibt (Auftragsarchivierung). 
+Für die Unterlagen gelten die bisher für sie maßgebenden Rechtsvorschriften fort. 
+Die Verantwortung des Marktarchivs beschränkt sich auf die in § 5 Absatz 1 Satz 1 bestimmten Maßnahmen.
+
+### §5 Verwaltung und Sicherung des Archivgutes
+
+(1) Das Marktarchiv hat die ordnungs- und sachgemäße dauernde Aufbewahrung und Benutzbarkeit des Archivgutes und seinen Schutz vor unbefugter Benutzung oder Vernichtung durch geeignete technische, personelle und organisatorische Maßnahmen sicherzustellen. 
+Das Marktarchiv hat das Verfügungsrecht über das Archivgut und ist befugt, das Archivgut nach archivwissenschaftlichen Gesichtspunkten zu ordnen, durch Findmittel zu erschließen, sowie Unterlagen, deren Archivwürdigkeit nicht mehr gegeben ist, zu vernichten.
+
 (2) Die Verknüpfung personenbezogener Daten durch das Archiv ist nur zulässig, wenn schutzwürdige Belange Betroffener oder Dritter nicht beeinträchtigt werden.
-Abschnitt III Benutzung
-§6 Benutzungsberechtigung
-Das im Marktarchiv verwahrte Archivgut steht nach Maßgabe dieser Satzung Behörden, Gerichten und sonstigen öffentlichen Stellen, natürlichen und juristischen Personen auf Antrag für die Benutzung zur Verfügung. Minderjährige können zur Benutzung zugelassen werden. Die Zustimmung der gesetzlichen Vertreterinnen und Vertreter soll vorliegen.
+
+## Abschnitt III Benutzung
+
+### §6 Benutzungsberechtigung
+
+Das im Marktarchiv verwahrte Archivgut steht nach Maßgabe dieser Satzung Behörden, Gerichten und sonstigen öffentlichen Stellen, natürlichen und juristischen Personen auf Antrag für die Benutzung zur Verfügung. 
+Minderjährige können zur Benutzung zugelassen werden. 
+Die Zustimmung der gesetzlichen Vertreterinnen und Vertreter soll vorliegen.
  
-  Markt Sommerhausen
-Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen
-(Inkrafttreten: 12.09.2020)
-§7 Benutzungszweck
-Das im Marktarchiv verwahrte Archivgut kann nach Maßgabe dieser Satzung benutzt werden, soweit ein berechtigtes Interesse an der Benutzung glaubhaft gemacht wird und Schutzfristen dem nicht entgegenstehen. Ein berechtigtes Interesse ist insbesondere gegeben, wenn die Benutzung zu amtlichen, wissenschaftlichen, heimatkundlichen, familiengeschichtlichen, rechtlichen, unterrichtlichen oder publizistischen Zwecken oder zur Wahrnehmung von berechtigten persönlichen Belangen erfolgt.
-§8 Benutzungsantrag
-(1) Die Benutzung ist beim Marktarchiv schriftlich zu beantragen. Der Benutzer/Die Benutzerin hat sich bei Bedarf auszuweisen.
-(2) Im Benutzungsantrag sind der Name, der Vorname und die Anschrift des Benutzers/der Benutzerin, gegebenenfalls der Name und die Anschrift des Auftraggebers/der Auftraggeberin, sowie das Benutzungsvorhaben, der überwiegende Benutzungszweck und die Art der Auswertung anzugeben. Ist der Benutzer/die Benutzerin minderjährig, hat er/sie dies anzuzeigen. Für jedes Benutzungsvorhaben ist ein eigener Benutzungsantrag zu erstellen.
+### §7 Benutzungszweck
+Das im Marktarchiv verwahrte Archivgut kann nach Maßgabe dieser Satzung benutzt werden, soweit ein berechtigtes Interesse an der Benutzung glaubhaft gemacht wird und Schutzfristen dem nicht entgegenstehen. 
+Ein berechtigtes Interesse ist insbesondere gegeben, wenn die Benutzung zu amtlichen, wissenschaftlichen, heimatkundlichen, familiengeschichtlichen, rechtlichen, unterrichtlichen oder publizistischen Zwecken oder zur Wahrnehmung von berechtigten persönlichen Belangen erfolgt.
+
+### §8 Benutzungsantrag
+
+(1) Die Benutzung ist beim Marktarchiv schriftlich zu beantragen. 
+Der Benutzer/Die Benutzerin hat sich bei Bedarf auszuweisen.
+
+(2) Im Benutzungsantrag sind der Name, der Vorname und die Anschrift des Benutzers/der Benutzerin, gegebenenfalls der Name und die Anschrift des Auftraggebers/der Auftraggeberin, sowie das Benutzungsvorhaben, der überwiegende Benutzungszweck und die Art der Auswertung anzugeben. 
+Ist der Benutzer/die Benutzerin minderjährig, hat er/sie dies anzuzeigen. 
+Für jedes Benutzungsvorhaben ist ein eigener Benutzungsantrag zu erstellen.
+
 (3) Der Benutzer/Die Benutzerin hat sich zur Beachtung der Archivsatzung zu verpflichten.
+
 (4) Bei schriftlichen oder mündlichen Anfragen kann auf einen schriftlichen Benutzungsantrag verzichtet werden.
-§9 Schutzfristen
-(1) Soweit durch Rechtsvorschriften oder nach Maßgabe des Absatzes 2 nichts anderes bestimmt ist, bleibt Archivgut, mit Ausnahme, bereits bei ihrer Entstehung zur Veröffentlichung bestimmter Unterlagen für die Dauer von 30 Jahren seit seiner Entstehung von der Benutzung ausgeschlossen. Archivgut, das sich auf natürliche Personen bezieht (personenbezogenes Archivgut), darf erst 10 Jahre nach dem Tod des/der Betroffenen benutzt werden. Ist der Todestag nicht oder nur mit unvertretbarem Aufwand festzustellen, endet die Schutzfrist 110 Jahre nach der Geburt des/der Betroffenen. Archivgut, das besonderen Geheimhaltungsvorschriften unterliegt, darf frühestens 60 Jahre nach seiner Entstehung benutzt werden. Für Archivgut, das Rechtsvorschriften des Bundes über Geheimhaltung im Sinn der §§ 8, 10 und 11 des Bundesarchivgesetzes unterliegt, gelten die Schutzfristen des § 5 des Bundesarchivgesetzes. Die Schutzfristen gelten nicht für Maßnahmen nach § 5 Absatz 1 Satz 2.
+
+### §9 Schutzfristen
+(1) Soweit durch Rechtsvorschriften oder nach Maßgabe des Absatzes 2 nichts anderes bestimmt ist, bleibt Archivgut, mit Ausnahme, bereits bei ihrer Entstehung zur Veröffentlichung bestimmter Unterlagen für die Dauer von 30 Jahren seit seiner Entstehung von der Benutzung ausgeschlossen. 
+Archivgut, das sich auf natürliche Personen bezieht (personenbezogenes Archivgut), darf erst 10 Jahre nach dem Tod des/der Betroffenen benutzt werden. 
+Ist der Todestag nicht oder nur mit unvertretbarem Aufwand festzustellen, endet die Schutzfrist 110 Jahre nach der Geburt des/der Betroffenen. 
+Archivgut, das besonderen Geheimhaltungsvorschriften unterliegt, darf frühestens 60 Jahre nach seiner Entstehung benutzt werden. 
+Für Archivgut, das Rechtsvorschriften des Bundes über Geheimhaltung im Sinn der §§ 8, 10 und 11 des Bundesarchivgesetzes unterliegt, gelten die Schutzfristen des § 5 des Bundesarchivgesetzes. 
+Die Schutzfristen gelten nicht für Maßnahmen nach § 5 Absatz 1 Satz 2.
+
 (2) Mit Zustimmung des 1. Bürgermeisters/der 1. Bürgermeisterin können die Schutzfristen vom Marktarchiv im einzelnen Benutzungsfall oder für bestimmte Archivgutgruppen verkürzt werden, wenn durch Rechtsvorschriften nichts anderes bestimmt ist und kein Grund zu der Annahme besteht, dass schutzwürdige Belange Betroffener oder Dritter entgegenstehen.
-Seite 4 von 8
- 
-  Markt Sommerhausen
-Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen
-(Inkrafttreten: 12.09.2020) Seite 5 von 8
-Bei personenbezogenem Archivgut ist eine Verkürzung nur zulässig, wenn der/die Betroffene eingewilligt hat oder wenn die Benutzung zur Erreichung des beabsichtigten wissenschaftlichen Zwecks, zur Behebung einer bestehenden Beweisnot oder aus sonstigen im überwiegenden Interesse der abgebenden Stelle oder eines/einer Dritten liegenden Gründen unerlässlich ist und sichergestellt ist, dass schutzwürdige Belange des/der Betroffenen oder Dritter nicht beeinträchtigt werden. Die Schutzfristen können vom Marktarchiv mit Zustimmung des 1. Bürgermeisters/der 1. Bürgermeisterin um höchstens 30 Jahre verlängert werden, wenn dies im öffentlichen Interesse liegt.
-(3) Die Benutzung von Archivgut durch Stellen, bei denen es erwachsen ist oder die es abgegeben haben, ist auch innerhalb der Schutzfristen der Absätze 1 und 2 zulässig. Diese Schutzfristen gelten jedoch, wenn das Archivgut hätte gesperrt werden müssen.
-(4) Der Antrag auf Verkürzung von Schutzfristen ist von dem Benutzer/der Benutzerin schriftlich bei dem Marktarchiv zu stellen. Bei personenbezogenem Archivgut nach Absatz 2 Satz 2 hat der Benutzer/die Benutzerin die Einwilligung des/der Betroffenen beizubringen oder nachzuweisen, dass die Benutzung zur Erreichung des beabsichtigten wissenschaftlichen Zwecks, zur Behebung einer bestehenden Beweisnot oder aus sonstigen im überwiegenden Interesse der abgebenden Stelle oder eines/einer Dritten liegenden Gründen unerlässlich ist.
+Bei personenbezogenem Archivgut ist eine Verkürzung nur zulässig, wenn der/die Betroffene eingewilligt hat oder wenn die Benutzung zur Erreichung des beabsichtigten wissenschaftlichen Zwecks, zur Behebung einer bestehenden Beweisnot oder aus sonstigen im überwiegenden Interesse der abgebenden Stelle oder eines/einer Dritten liegenden Gründen unerlässlich ist und sichergestellt ist, dass schutzwürdige Belange des/der Betroffenen oder Dritter nicht beeinträchtigt werden. 
+Die Schutzfristen können vom Marktarchiv mit Zustimmung des 1. Bürgermeisters/der 1. Bürgermeisterin um höchstens 30 Jahre verlängert werden, wenn dies im öffentlichen Interesse liegt.
+
+(3) Die Benutzung von Archivgut durch Stellen, bei denen es erwachsen ist oder die es abgegeben haben, ist auch innerhalb der Schutzfristen der Absätze 1 und 2 zulässig. 
+Diese Schutzfristen gelten jedoch, wenn das Archivgut hätte gesperrt werden müssen.
+
+(4) Der Antrag auf Verkürzung von Schutzfristen ist von dem Benutzer/der Benutzerin schriftlich bei dem Marktarchiv zu stellen. 
+Bei personenbezogenem Archivgut nach Absatz 2 Satz 2 hat der Benutzer/die Benutzerin die Einwilligung des/der Betroffenen beizubringen oder nachzuweisen, dass die Benutzung zur Erreichung des beabsichtigten wissenschaftlichen Zwecks, zur Behebung einer bestehenden Beweisnot oder aus sonstigen im überwiegenden Interesse der abgebenden Stelle oder eines/einer Dritten liegenden Gründen unerlässlich ist.
+
 (5) Unterlagen nach Art. 11 Absatz 4 Satz 2 BayArchivG dürfen bis 60 Jahre nach ihrer Entstehung nur benutzt werden, wenn die Benutzung dem Vorteil des/der Betroffenen zu dienen bestimmt ist oder der/die Betroffene eingewilligt hat.
-§ 10 Benutzungsgenehmigung
-(1) Die Benutzungsgenehmigung erteilt das Marktarchiv. Sie gilt nur für das laufende Kalenderjahr, für das im Benutzungsantrag angegebene Benutzungsvorhaben und für den angegebenen Benutzungszweck. Sie kann mit Nebenbestimmungen versehen werden.
-(2) Die Benutzungsgenehmigung des Archivs ist einzuschränken oder zu versagen, soweit
-a) Grund zu der Annahme besteht, dass Interessen der Bundesrepublik Deutschland oder eines ihrer Länder gefährdet würden,
-b) Grund zu der Annahme besteht, dass schutzwürdige Belange Betroffener oder Dritter entgegenstehen,
-c) Gründe des Geheimnisschutzes es erfordern,
-d) der Erhaltungszustand des Archivguts gefährdet würde,
-e) ein nicht vertretbarer Verwaltungsaufwand entstehen würde oder
-f) Vereinbarungen mit derzeitigen oder früheren Eigentümern entgegenstehen.
-(3) Die Benutzungsgenehmigung des Marktarchivs kann auch aus anderen wichtigen Gründen eingeschränkt oder versagt werden, insbesondere wenn
-a) die Interessen der Marktgemeinde verletzt werden könnten,
-b) der Antragssteller/die Antragstellerin gegen die Archivsatzung verstoßen oder ihm/ihr
-erteilte Nebenbestimmungen nicht eingehalten hat,
-c) der Ordnungszustand des Archivguts eine Benutzung nicht zulässt,
-d) Archivgut aus dienstlichen Gründen oder wegen gleichzeitiger anderweitiger Benutzung
-nicht verfügbar ist oder
-e) der Benutzungszweck anderweitig, insbesondere durch Einsichtnahme in Druckwerke
-oder in Reproduktionen erreicht werden kann.
+
+### § 10 Benutzungsgenehmigung
+
+(1) Die Benutzungsgenehmigung erteilt das Marktarchiv. 
+Sie gilt nur für das laufende Kalenderjahr, für das im Benutzungsantrag angegebene Benutzungsvorhaben und für den angegebenen Benutzungszweck. 
+Sie kann mit Nebenbestimmungen versehen werden.
+
+(2) Die Benutzungsgenehmigung des Archivs ist einzuschränken oder zu versagen, soweit  
+a) Grund zu der Annahme besteht, dass Interessen der Bundesrepublik Deutschland oder eines ihrer Länder gefährdet würden,  
+b) Grund zu der Annahme besteht, dass schutzwürdige Belange Betroffener oder Dritter entgegenstehen,  
+c) Gründe des Geheimnisschutzes es erfordern,  
+d) der Erhaltungszustand des Archivguts gefährdet würde,  
+e) ein nicht vertretbarer Verwaltungsaufwand entstehen würde oder. 
+f) Vereinbarungen mit derzeitigen oder früheren Eigentümern entgegenstehen.  
+
+(3) Die Benutzungsgenehmigung des Marktarchivs kann auch aus anderen wichtigen Gründen eingeschränkt oder versagt werden, insbesondere wenn  
+a) die Interessen der Marktgemeinde verletzt werden könnten,  
+b) der Antragssteller/die Antragstellerin gegen die Archivsatzung verstoßen oder ihm/ihr  
+erteilte Nebenbestimmungen nicht eingehalten hat,  
+c) der Ordnungszustand des Archivguts eine Benutzung nicht zulässt,  
+d) Archivgut aus dienstlichen Gründen oder wegen gleichzeitiger anderweitiger Benutzung nicht verfügbar ist oder  
+e) der Benutzungszweck anderweitig, insbesondere durch Einsichtnahme in Druckwerke oder in Reproduktionen erreicht werden kann.
  
-  Markt Sommerhausen
-Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen
-(Inkrafttreten: 12.09.2020) Seite 6 von 8
 (4) Die Benutzungsgenehmigung kann widerrufen oder zurückgenommen werden, insbesondere wenn
 a) Angaben im Benutzungsantrag nicht oder nicht mehr zutreffen,
 b) nachträglich Gründe bekannt werden, die zur Versagung der Benutzung geführt hätten,
