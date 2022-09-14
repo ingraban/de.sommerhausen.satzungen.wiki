@@ -1,6 +1,10 @@
 # Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen  
 (Archivsatzung)
 
+<style type="text/css">
+    ol { list-style-type: lower-alpha; }
+</style>
+
 ## Abschnitt I Allgemeines
 
 ### §1 Geltungsbereich
@@ -102,64 +106,97 @@ Bei personenbezogenem Archivgut nach Absatz 2 Satz 2 hat der Benutzer/die Benutz
 Sie gilt nur für das laufende Kalenderjahr, für das im Benutzungsantrag angegebene Benutzungsvorhaben und für den angegebenen Benutzungszweck. 
 Sie kann mit Nebenbestimmungen versehen werden.
 
-(2) Die Benutzungsgenehmigung des Archivs ist einzuschränken oder zu versagen, soweit  
-a) Grund zu der Annahme besteht, dass Interessen der Bundesrepublik Deutschland oder eines ihrer Länder gefährdet würden,  
-b) Grund zu der Annahme besteht, dass schutzwürdige Belange Betroffener oder Dritter entgegenstehen,  
-c) Gründe des Geheimnisschutzes es erfordern,  
-d) der Erhaltungszustand des Archivguts gefährdet würde,  
-e) ein nicht vertretbarer Verwaltungsaufwand entstehen würde oder. 
-f) Vereinbarungen mit derzeitigen oder früheren Eigentümern entgegenstehen.  
+(2) Die Benutzungsgenehmigung des Archivs ist einzuschränken oder zu versagen, soweit
+1. Grund zu der Annahme besteht, dass Interessen der Bundesrepublik Deutschland oder eines ihrer Länder gefährdet würden,  
+1. Grund zu der Annahme besteht, dass schutzwürdige Belange Betroffener oder Dritter entgegenstehen,  
+1. Gründe des Geheimnisschutzes es erfordern,  
+1. der Erhaltungszustand des Archivguts gefährdet würde,  
+1. ein nicht vertretbarer Verwaltungsaufwand entstehen würde oder. 
+1. Vereinbarungen mit derzeitigen oder früheren Eigentümern entgegenstehen.  
 
 (3) Die Benutzungsgenehmigung des Marktarchivs kann auch aus anderen wichtigen Gründen eingeschränkt oder versagt werden, insbesondere wenn  
-a) die Interessen der Marktgemeinde verletzt werden könnten,  
-b) der Antragssteller/die Antragstellerin gegen die Archivsatzung verstoßen oder ihm/ihr  
+1. die Interessen der Marktgemeinde verletzt werden könnten,  
+1. der Antragssteller/die Antragstellerin gegen die Archivsatzung verstoßen oder ihm/ihr  
 erteilte Nebenbestimmungen nicht eingehalten hat,  
-c) der Ordnungszustand des Archivguts eine Benutzung nicht zulässt,  
-d) Archivgut aus dienstlichen Gründen oder wegen gleichzeitiger anderweitiger Benutzung nicht verfügbar ist oder  
-e) der Benutzungszweck anderweitig, insbesondere durch Einsichtnahme in Druckwerke oder in Reproduktionen erreicht werden kann.
+1. der Ordnungszustand des Archivguts eine Benutzung nicht zulässt,  
+1. Archivgut aus dienstlichen Gründen oder wegen gleichzeitiger anderweitiger Benutzung nicht verfügbar ist oder  
+1. der Benutzungszweck anderweitig, insbesondere durch Einsichtnahme in Druckwerke oder in Reproduktionen erreicht werden kann.
  
-(4) Die Benutzungsgenehmigung kann widerrufen oder zurückgenommen werden, insbesondere wenn
-a) Angaben im Benutzungsantrag nicht oder nicht mehr zutreffen,
-b) nachträglich Gründe bekannt werden, die zur Versagung der Benutzung geführt hätten,
-c) der Benutzer/die Benutzerin gegen die Archivsatzung verstößt oder ihm/ihr erteilte
-Nebenbestimmungen nicht einhält oder
-d) der Benutzer/die Benutzerin Urheber- und Persönlichkeitsschutzrechte sowie
-schutzwürdige Belange Dritter nicht beachtet.
-(5) Die Benutzung kann auch auf Teile von Archivgut, auf anonymisierte Reproduktionen, auf die Erteilung von Auskünften oder auf besondere Zwecke, wie quantifizierende medizinische Forschung oder statistische Auswertung, beschränkt werden. Als Auflagen kommen insbesondere die Verpflichtung zur Anonymisierung von Namen bei einer Veröffentlichung und zur Beachtung schutzwürdiger Belange Betroffener oder Dritter sowie das Verbot der Weitergabe von Abschriften an Dritte in Betracht.
+(4) Die Benutzungsgenehmigung kann widerrufen oder zurückgenommen werden, insbesondere wenn  
+
+1. Angaben im Benutzungsantrag nicht oder nicht mehr zutreffen,  
+1. nachträglich Gründe bekannt werden, die zur Versagung der Benutzung geführt hätten,  
+1. der Benutzer/die Benutzerin gegen die Archivsatzung verstößt oder ihm/ihr erteilte Nebenbestimmungen nicht einhält oder  
+1. der Benutzer/die Benutzerin Urheber- und Persönlichkeitsschutzrechte sowie schutzwürdige Belange Dritter nicht beachtet.
+
+(5) Die Benutzung kann auch auf Teile von Archivgut, auf anonymisierte Reproduktionen, auf die Erteilung von Auskünften oder auf besondere Zwecke, wie quantifizierende medizinische Forschung oder statistische Auswertung, beschränkt werden. 
+Als Auflagen kommen insbesondere die Verpflichtung zur Anonymisierung von Namen bei einer Veröffentlichung und zur Beachtung schutzwürdiger Belange Betroffener oder Dritter sowie das Verbot der Weitergabe von Abschriften an Dritte in Betracht.
+
 (6) Im Fall einer Entscheidung aufgrund Absatz 2 Buchstaben a und c sowie Abs. 3 Buchstabe a holt das Marktarchiv vorher die Zustimmung des 1. Bürgermeisters/der 1. Bürgermeisterin ein.
+
 (7) Wird die Benutzung von Unterlagen nach Art. 11 Absatz 4 Satz 2 BayArchivG beantragt, so hat der Benutzer/die Benutzerin die Einwilligung des/der Betroffenen beizubringen oder nachzuweisen, dass die Benutzung dem Vorteil des/der Betroffenen zu dienen bestimmt ist.
-§ 11 Benutzung im Marktarchiv
-(1) Die Benutzung erfolgt unter Aufsicht durch die Einsichtnahme in Findmittel, Archivgut und Reproduktionen in den dafür vorgesehenen Räumen des Marktarchivs. Das Marktarchiv kann die Benutzung auch durch Beantwortung von schriftlichen oder mündlichen Anfragen, durch Abgabe von Reproduktionen oder durch Versendung von Archivgut ermöglichen.
+
+### § 11 Benutzung im Marktarchiv
+
+(1) Die Benutzung erfolgt unter Aufsicht durch die Einsichtnahme in Findmittel, Archivgut und Reproduktionen in den dafür vorgesehenen Räumen des Marktarchivs. 
+Das Marktarchiv kann die Benutzung auch durch Beantwortung von schriftlichen oder mündlichen Anfragen, durch Abgabe von Reproduktionen oder durch Versendung von Archivgut ermöglichen.
+
 (2) Mündliche oder schriftliche Auskünfte können sich auf Hinweise auf einschlägiges Archivgut beschränken.
-(3) Archivgut, Reproduktionen, Findmittel und sonstige Hilfsmittel sind mit größter Sorgfalt zu behandeln. Eine Änderung des Ordnungszustandes, die Entfernung von Bestandteilen und die Anbringung oder Tilgung von Vermerken sind unzulässig. Archivalien dürfen nicht als Schreibunterlage genutzt werden. Für ihre Benutzung kann die Verwendung bestimmter bereitgestellter Hilfsmittel, wie z.B. Handschuhe, Buchstützen oder –kissen, verbindlich vorgeschrieben werden. Für handschriftliche Notizen dürfen ausschließlich Bleistifte verwendet werden.
-(4) Das eigenmächtige Entfernen von Archivgut aus den für die Benutzung vorgesehenen Räumen ist untersagt. Das Marktarchiv ist berechtigt, Kontrollen durchzuführen.
-(5) Die Verwendung von technischen Geräten bei der Benutzung, wie Kamera, Schreibmaschine, Diktiergerät, Computer oder beleuchtete Leselupe bedarf besonderer Genehmigung. Diese kann nur erteilt werden, wenn durch die Verwendung der Geräte weder Archivgut gefährdet noch der geordnete Ablauf der Benutzung gestört wird. Zum Schutz des Archivgutes ist es untersagt, zu rauchen, zu essen und zu trinken. Beeinträchtigungen Anderer sind zu vermeiden, Mobiltelefone auszuschalten. Taschen, Mappen, Mäntel und dergleichen dürfen in die Benutzerräume nicht mitgenommen werden.
+
+(3) Archivgut, Reproduktionen, Findmittel und sonstige Hilfsmittel sind mit größter Sorgfalt zu behandeln. 
+Eine Änderung des Ordnungszustandes, die Entfernung von Bestandteilen und die Anbringung oder Tilgung von Vermerken sind unzulässig. 
+Archivalien dürfen nicht als Schreibunterlage genutzt werden. 
+Für ihre Benutzung kann die Verwendung bestimmter bereitgestellter Hilfsmittel, wie z.B. Handschuhe, Buchstützen oder –kissen, verbindlich vorgeschrieben werden. 
+Für handschriftliche Notizen dürfen ausschließlich Bleistifte verwendet werden.
+
+(4) Das eigenmächtige Entfernen von Archivgut aus den für die Benutzung vorgesehenen Räumen ist untersagt. 
+Das Marktarchiv ist berechtigt, Kontrollen durchzuführen.
+
+(5) Die Verwendung von technischen Geräten bei der Benutzung, wie Kamera, Schreibmaschine, Diktiergerät, Computer oder beleuchtete Leselupe bedarf besonderer Genehmigung. 
+Diese kann nur erteilt werden, wenn durch die Verwendung der Geräte weder Archivgut gefährdet noch der geordnete Ablauf der Benutzung gestört wird. 
+Zum Schutz des Archivgutes ist es untersagt, zu rauchen, zu essen und zu trinken. 
+Beeinträchtigungen Anderer sind zu vermeiden, Mobiltelefone auszuschalten. Taschen, Mappen, Mäntel und dergleichen dürfen in die Benutzerräume nicht mitgenommen werden.
  
-  Markt Sommerhausen
-Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen
-(Inkrafttreten: 12.09.2020) Seite 7 von 8
 (6) Die Anzahl der gleichzeitig vorgelegten Archivalien kann aus Sicherheitsgründen beschränkt werden.
+
 (7) Benutzer/Benutzerinnen werden archivfachlich beraten, auf weitergehende Hilfe, z.B. beim Lesen alter Schriften, besteht kein Anspruch.
-§ 12 Reproduktionen
-(1) Die Anfertigung von Reproduktionen kann nur nach Maßgabe der §§ 6 bis 10 erfolgen. Reproduktionen werden durch das Marktarchiv oder einer von diesem beauftragten Stelle hergestellt.
+
+### § 12 Reproduktionen
+
+(1) Die Anfertigung von Reproduktionen kann nur nach Maßgabe der §§ 6 bis 10 erfolgen. 
+Reproduktionen werden durch das Marktarchiv oder einer von diesem beauftragten Stelle hergestellt.
+
 (2) Eine Veröffentlichung, Weitergabe oder Vervielfältigung von Reproduktionen ist nur mit vorheriger Zustimmung des Marktarchivs zulässig.
+
 (3) Bei einer Veröffentlichung von Reproduktionen sind das Marktarchiv und die dort verwendete Archivsignatur anzugeben.
-§ 13 Versendung von Archivgut
-(1) Auf die Versendung von Archivgut zur Benutzung außerhalb des Marktarchivs besteht kein Anspruch. Sie kann in begründeten Ausnahmefällen erfolgen, insbesondere wenn das Archivgut zu amtlichen Zwecken bei öffentlichen Stellen oder für Ausstellungszwecke benötigt wird. Die Versendung kann von Auflagen abhängig gemacht werden.
+
+### § 13 Versendung von Archivgut
+
+(1) Auf die Versendung von Archivgut zur Benutzung außerhalb des Marktarchivs besteht kein Anspruch. 
+Sie kann in begründeten Ausnahmefällen erfolgen, insbesondere wenn das Archivgut zu amtlichen Zwecken bei öffentlichen Stellen oder für Ausstellungszwecke benötigt wird. 
+Die Versendung kann von Auflagen abhängig gemacht werden.
+
 (2) Archivgut kann zu nichtamtlichen Zwecken an Archive mit gemeindlich bestelltem fachkundigem Archivpfleger versandt werden, sofern sich diese verpflichten, das Archivgut in den Benutzerräumen unter Aufsicht nur dem Antragssteller/der Antragstellerin vorzulegen, es archivfachlich einwandfrei zu verwahren, keine Reproduktionen anzufertigen und das Archivgut nach Ablauf der Ausleihfrist zurückzusenden.
+
 (3) Eine Versendung von Archivgut für Ausstellungen ist nur möglich, wenn sichergestellt ist, dass das Archivgut wirksam vor Verlust und Beschädigung geschützt wird und der Ausstellungszweck nicht durch Reproduktionen oder Nachbildungen erreicht werden kann.
+
 (4) Das verliehene Archivgut kann aus wichtigen Gründen jederzeit von dem Marktarchiv zurückgefordert werden.
-§ 14 Belegexemplar
-Von jeder Veröffentlichung, die zu einem erheblichen Teil unter Verwendung von Archivgut des Marktarchivs angefertigt worden ist, ist diesem ein Exemplar kostenlos zu überlassen. Entsprechendes gilt für die Veröffentlichung von Reproduktionen. Auf die Abgabe kann in Ausnahmefällen verzichtet werden.
- 
- Markt Sommerhausen
-Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen
-(Inkrafttreten: 12.09.2020)
-§ 15 Inkrafttreten
+
+### § 14 Belegexemplar
+
+Von jeder Veröffentlichung, die zu einem erheblichen Teil unter Verwendung von Archivgut des Marktarchivs angefertigt worden ist, ist diesem ein Exemplar kostenlos zu überlassen. 
+Entsprechendes gilt für die Veröffentlichung von Reproduktionen. 
+Auf die Abgabe kann in Ausnahmefällen verzichtet werden.
+
+### § 15 Inkrafttreten
 Diese Satzung tritt am Tage nach ihrer Bekanntmachung in Kraft.
-Bekanntmachungsvermerk:
-Die Satzung wurde am 11.09.2020 in der Verwaltung der Verwaltungsgemeinschaft Eibelstadt sowie beim Markt Sommerhausen zur öffentlichen Einsichtnahme ausgelegt. Hierauf wurde durch Anschlag an den Amtstafeln hingewiesen.
-Die Anschläge wurden am 11.09.2020 angeheftet und am 25.09.2020 wieder abgenommen. Sommerhausen, 28.09.2020
-gez.
-Wilfried Saak
-1. Bürgermeister
+
+Bekanntmachungsvermerk:  
+Die Satzung wurde am 11.09.2020 in der Verwaltung der Verwaltungsgemeinschaft Eibelstadt sowie beim Markt Sommerhausen zur öffentlichen Einsichtnahme ausgelegt. 
+Hierauf wurde durch Anschlag an den Amtstafeln hingewiesen.  
+Die Anschläge wurden am 11.09.2020 angeheftet und am 25.09.2020 wieder abgenommen. 
+
+Sommerhausen, 28.09.2020  
+gez.  
+Wilfried Saak  
+(1. Bürgermeister)
