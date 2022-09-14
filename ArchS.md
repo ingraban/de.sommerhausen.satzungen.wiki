@@ -1,10 +1,6 @@
 # Satzung für Aufgaben und Benutzung des Marktarchivs Sommerhausen  
 (Archivsatzung)
 
-<style type="text/css">
-    ol { list-style-type: lower-alpha; }
-</style>
-
 ## Abschnitt I Allgemeines
 
 ### §1 Geltungsbereich
